@@ -1,0 +1,10 @@
+1. Moje první aplikace
+
+Vytvoř jednoduchý formulář ve WPF.
+
+    aplikace bude mít název „Moje první appka“
+    formulář bude po uživateli požadovat jeho jméno
+    použij TextBlock, TextBox a tlačítko Button s textem „Odeslat“
+    po stisknutí tlačítka vypiš pozdrav „Ahoj [JMÉNO]!“
+
+Bonus: Nastav aplikaci vlastní ikonu.
