@@ -1,0 +1,7 @@
+4. Kalkulačka
+
+Vytvoř jednoduchou kalkulačku s grafickým uživatelským rozhraním.
+
+    uživatel zadá čísla a vybere požadovanou početní operaci
+    aplikace vypočítá a zobrazí výsledek
+    u číselných vstupů využij int.TryParse() a upozorni na neplatné hodnoty
