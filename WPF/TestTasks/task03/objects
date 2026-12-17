@@ -1,0 +1,5 @@
+<Grid>
+    <TextBox x:Name="TextInput" HorizontalAlignment="Left" Margin="246,0,0,0" TextWrapping="Wrap" VerticalAlignment="Center" Width="221" FontSize="20" TextChanged="TextBox_TextChanged" Height="86"/>
+    <TextBlock x:Name="TextOutput" HorizontalAlignment="Left" Margin="246,265,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="98" Width="221" FontSize="20" FontFamily="MV Boli"/>
+    <TextBlock HorizontalAlignment="Left" Margin="246,85,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="107" Width="221" FontSize="20" Text="Write text and It'll show down the page with different font family"/>
+</Grid>
