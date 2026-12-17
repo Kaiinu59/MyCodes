@@ -1,0 +1,29 @@
+namespace WpfApp1
+{
+    public partial class MainWindow : Window
+    {
+        public MainWindow()
+        {
+            InitializeComponent();
+        }
+
+        private void TextBox_TextChanged(object sender, TextChangedEventArgs e)
+        {
+
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            double number;
+            
+            if(double.TryParse(TextInput.Text, out number))
+            {
+                TextOutput.Text = $"Double your input: {number * 2}";
+            }
+            else
+            {
+                MessageBox.Show("Invalid input, use numbers.");
+            }
+        }
+    }
+}
