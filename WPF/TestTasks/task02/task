@@ -1,0 +1,8 @@
+2. Dvojnásobič
+
+Vytvoř aplikaci, která zdvojnásobí uživatelem zadané číslo.
+
+    uživatel zadá číslo do TextBox
+    aplikace vypočítá jeho dvojnásobek a zobrazí výsledek
+    při zpracování vstupu využij int.TryParse()
+    upozorni uživatele na neplatný vstup
