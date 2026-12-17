@@ -1,0 +1,7 @@
+3. Kopírování textu
+
+Vytvoř aplikaci, která průběžně zobrazuje text zadávaný uživatelem.
+
+    uživatel zadává text do TextBox
+    stejný text se v reálném čase zobrazuje v dolní části okna
+    zobrazený text bude mít jiný font než text ve vstupním poli
