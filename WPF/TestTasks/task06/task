@@ -1,0 +1,10 @@
+6. Objednávka pizzy
+
+Vytvoř aplikaci pro sestavení pizzy pomocí CheckBox prvků.
+
+    základní pizza stojí 150 Kč
+    uživatel může přidat libovolnou kombinaci přísad:
+        sýr: +20 Kč
+        ananas: +30 Kč
+        olivy: +25 Kč
+    průběžně aktualizuj výslednou cenu pizzy podle zaškrtnutých přísad
