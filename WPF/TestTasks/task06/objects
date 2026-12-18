@@ -1,0 +1,9 @@
+<Grid>
+    <TextBlock HorizontalAlignment="Left" Margin="232,94,0,0" TextWrapping="Wrap" VerticalAlignment="Top" FontSize="20" Width="118" Height="60" Text="Order pizza: "/>
+    <CheckBox x:Name="Cheese" Content="Cheese&#xD;&#xA;+20$" HorizontalAlignment="Left" Margin="232,159,0,0" VerticalAlignment="Top" Height="53" Width="113" FontSize="20" Checked="CheckBox_Checked"/>
+    <Button x:Name="Button" Content="Continue" HorizontalAlignment="Left" Margin="232,217,0,0" VerticalAlignment="Top" Height="40" Width="113" FontSize="20" Click="Button_Click_1" IsEnabled="False"/>
+    <TextBlock x:Name="TextOutput" HorizontalAlignment="Left" Margin="350,217,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="40" Width="218" FontSize="20" Text="Final cost: "/>
+    <CheckBox x:Name="Pineapple" Content="Pineapple&#xD;&#xA;+30$&#xD;&#xA;" HorizontalAlignment="Left" Margin="339,159,0,0" VerticalAlignment="Top" Height="53" Width="112" FontSize="20" Checked="CheckBox_Checked"/>
+    <CheckBox x:Name="Olives" Content="Olives&#xD;&#xA;+25$" HorizontalAlignment="Left" Margin="456,159,0,0" VerticalAlignment="Top" Height="53" Width="113" FontSize="20" Checked="CheckBox_Checked"/>
+    <CheckBox x:Name="Pizza" Content="Basic pizza costs 150$" HorizontalAlignment="Left" Margin="350,94,0,0" VerticalAlignment="Top" FontSize="20" Height="60" Width="218" Checked="Pizza_Checked"/>
+</Grid>
