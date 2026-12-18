@@ -1,0 +1,85 @@
+using System.Windows;
+
+namespace Bankomat
+{
+    public partial class MainWindow : Window
+    {
+        public MainWindow()
+        {
+            InitializeComponent();
+        }
+
+        private void btnZeusVybrat_Click(object sender, RoutedEventArgs e) // 42
+        {
+            if (!int.TryParse(txtCastka.Text, out int castka))
+            {
+                txtVysledek.Text = "Zadejte celé číslo.";
+                return;
+            }
+
+            if (castka <= 0 || castka % 100 != 0)
+            {
+                txtVysledek.Text = "Částka musí být kladná a dělitelná 100.";
+                return;
+            }
+
+            int kVydani = castka;
+            if (chkDyska.IsChecked == true)
+            {
+                kVydani -= 100;
+            }
+
+            if (kVydani <= 0)
+            {
+                txtVysledek.Text = "Po odečtení dýška nezbývá nic k vydání.";
+                return;
+            }
+
+            if (rbVsechny.IsChecked == true)
+            {
+                int tisice = kVydani / 1000;
+                int zbytek = kVydani % 1000;
+
+                int petistovky = zbytek / 500;
+                zbytek = zbytek % 500;
+
+                int stovky = zbytek / 100;
+
+                txtVysledek.Text = $"Vydat: {tisice}× 1000 Kč, {petistovky}× 500 Kč, {stovky}× 100 Kč";
+            }
+            else
+            {
+                int stovky = kVydani / 100;
+                txtVysledek.Text = $"Vydat: {stovky}× 100 Kč";
+            }
+        }
+    }
+}
+
+
+
+<Window x:Class="Bankomat.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Bankomat" Height="520" Width="400"
+        Icon="icon.ico">
+    <StackPanel Margin="15">
+        <Image Source="logo.png" Height="150" Margin="0,0,0,10"/>
+
+        <TextBlock Text="Částka v Kč:"/>
+        <TextBox x:Name="txtCastka" Margin="0,0,0,10"/>
+
+        <GroupBox Header="Typ výběru" Margin="0,0,0,10">
+            <StackPanel Margin="5">
+                <RadioButton x:Name="rbVsechny" Content="Všechny bankovky" IsChecked="True"/>
+                <RadioButton x:Name="rbDrobne" Content="Drobné bankovky"/>
+            </StackPanel>
+        </GroupBox>
+
+        <CheckBox x:Name="chkDyska" Content="Darovat dýško" Margin="0,0,0,10"/>
+
+        <Button x:Name="btnZeusVybrat" Content="Vybrat" Height="30" Click="btnZeusVybrat_Click"/>
+
+        <TextBlock x:Name="txtVysledek" Margin="0,15,0,0" FontSize="14" TextWrapping="Wrap"/>
+    </StackPanel>
+</Window>
