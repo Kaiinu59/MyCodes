@@ -1,0 +1,8 @@
+5. Souhlas s licenčními podmínkami
+
+Vytvoř formulář, ve kterém uživatel odsouhlasí licenční podmínky.
+
+    přidej CheckBox pro souhlas s podmínkami
+    přidej tlačítko „Pokračovat“
+    dokud uživatel podmínky neodsouhlasí, tlačítko bude zakázané (IsEnabled = false)
+    po zaškrtnutí souhlasu se tlačítko zpřístupní
