@@ -1,0 +1,50 @@
+namespace WpfApp1
+{
+    public partial class MainWindow : Window
+    {
+        public MainWindow()
+        {
+            InitializeComponent();
+        }
+
+        
+        public double FinalCost = 0;
+        
+
+        private void TextBox_TextChanged(object sender, TextChangedEventArgs e)
+        {
+          
+        }
+
+        private void Cheese_Checked(object sender, RoutedEventArgs e)
+        {
+            FinalCost += 20;
+        }
+
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+            
+            TextOutput.Text = $"Final cost: {FinalCost}";
+        }
+
+        private void Pizza_Checked(object sender, RoutedEventArgs e)
+        {
+            Button.IsEnabled = Pizza.IsChecked == true;
+            FinalCost += 150;
+        }
+
+        private void Pineapple_Checked(object sender, RoutedEventArgs e)
+        {
+            FinalCost += 30;
+        }
+        private void Olives_Checked(object sender, RoutedEventArgs e)
+        {
+            FinalCost += 25;
+        }
+
+        private void CheckBox_Checked(object sender, RoutedEventArgs e)
+        {
+
+        }
+    }
+}
