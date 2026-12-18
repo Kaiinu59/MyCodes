@@ -1,0 +1,31 @@
+<Grid>
+    <Button Content="1" HorizontalAlignment="Left" Margin="95,120,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="2" HorizontalAlignment="Left" Margin="140,120,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="4" HorizontalAlignment="Left" Margin="95,161,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="5" HorizontalAlignment="Left" Margin="140,161,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="3" HorizontalAlignment="Left" Margin="185,120,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="6" HorizontalAlignment="Left" Margin="185,161,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="9" HorizontalAlignment="Left" Margin="185,202,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="8" HorizontalAlignment="Left" Margin="140,202,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="7" HorizontalAlignment="Left" Margin="95,202,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="0" HorizontalAlignment="Left" Margin="140,243,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <TextBox HorizontalAlignment="Left" Margin="95,79,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="130" Height="36" FontSize="20"/>
+    <Button Content="+" HorizontalAlignment="Left" Margin="267,120,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="-" HorizontalAlignment="Left" Margin="267,161,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="*" HorizontalAlignment="Left" Margin="267,202,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="/" HorizontalAlignment="Left" Margin="267,243,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20" RenderTransformOrigin="0.533,0.396"/>
+    <Button Content="1" HorizontalAlignment="Left" Margin="352,120,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="2" HorizontalAlignment="Left" Margin="397,120,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="4" HorizontalAlignment="Left" Margin="352,161,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="5" HorizontalAlignment="Left" Margin="397,161,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="3" HorizontalAlignment="Left" Margin="442,120,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="6" HorizontalAlignment="Left" Margin="442,161,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="9" HorizontalAlignment="Left" Margin="442,202,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="8" HorizontalAlignment="Left" Margin="397,202,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="7" HorizontalAlignment="Left" Margin="352,202,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <Button Content="0" HorizontalAlignment="Left" Margin="397,243,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20"/>
+    <TextBox HorizontalAlignment="Left" Margin="352,79,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="130" Height="36" FontSize="20"/>
+    <Button Content="=" HorizontalAlignment="Left" Margin="527,120,0,0" VerticalAlignment="Top" Height="36" Width="40" FontSize="20" Click="Button_Click"/>
+    <TextBox HorizontalAlignment="Left" Margin="619,79,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="130" Height="36" FontSize="20"/>
+
+</Grid>
