@@ -41,7 +41,7 @@ namespace WpfApp3
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {
-           
+            if (!GameActive) return;
             if (rb1.IsChecked == true)
             {
                 QtyDel = 1;
@@ -57,7 +57,7 @@ namespace WpfApp3
 
             if (QtyDel > QtyX)
             {
-                MessageBox.Show($"Na stole jsou jen {QtyX} sirky, odeberte méně.");
+                MessageBox.Show($"X lefts: {QtyX}, try to delete less.");
                 return;
             } 
             else
