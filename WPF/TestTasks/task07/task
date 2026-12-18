@@ -1,0 +1,13 @@
+7. Objednávka vstupenek
+
+Vytvoř aplikaci pro objednávání vstupenek na koncert.
+
+    uživatel si vybere jednu kategorii vstupenek:
+        dospělý: 200 Kč
+        student: 150 Kč
+        dítě: 100 Kč
+    uživatel může objednat libovolný počet vstupenek z vybrané kategorie
+    k objednávce může přidat:
+        popcorn: +60 Kč
+        rychlý nákup: +30 Kč
+    po kliknutí na tlačítko „Objednat“ se zobrazí výsledná cena
