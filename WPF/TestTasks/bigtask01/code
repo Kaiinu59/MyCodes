@@ -1,0 +1,80 @@
+namespace WpfApp3
+{
+    /// <summary>
+    /// Логика взаимодействия для MainWindow.xaml
+    /// </summary>
+    public partial class MainWindow : Window
+    {
+        public MainWindow()
+        {
+            InitializeComponent();
+        }
+
+        public int QtyX = 11;
+        public int PlayerOrder = 1;
+        public bool GameActive = true;
+        public int QtyDel = 1;
+        
+
+
+
+
+        private void RadioButton_Checked(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void RadioButton_Checked_1(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void RadioButton_Checked_2(object sender, RoutedEventArgs e)
+        {
+
+        }
+        private void SwitchPlayer()
+        {
+            PlayerOrder = (PlayerOrder == 1) ? 2 : 1;
+        } 
+
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+           
+            if (rb1.IsChecked == true)
+            {
+                QtyDel = 1;
+            }
+            else if (rb2.IsChecked == true)
+            {
+                QtyDel = 2;
+            }
+            else if (rb3.IsChecked == true)
+            {
+                QtyDel = 3;
+            }
+
+            if (QtyDel > QtyX)
+            {
+                MessageBox.Show($"Na stole jsou jen {QtyX} sirky, odeberte méně.");
+                return;
+            } 
+            else
+            {
+                SwitchPlayer();
+            }
+            
+            QtyX -= QtyDel;
+            TxtInfo1.Text = $"x lefts: {QtyX}\r\n";
+            TxtInfo2.Text = $"Player: {PlayerOrder}\r\n";
+
+            if (QtyX == 0)
+            {
+                GameActive = false;
+                MessageBox.Show($"Game over, Player {PlayerOrder} won, congratulation");
+                return;
+            }
+        }
+    }
+}
