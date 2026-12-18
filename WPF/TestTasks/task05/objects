@@ -1,0 +1,6 @@
+<Grid>
+    <TextBlock HorizontalAlignment="Left" Margin="232,94,0,0" TextWrapping="Wrap" VerticalAlignment="Top" FontSize="20" Width="305" Height="60" Text="Interact with checkbox"/>
+    <CheckBox x:Name="CheckBox" Content="I agree to &#xD;&#xA;the terms" HorizontalAlignment="Left" Margin="232,159,0,0" VerticalAlignment="Top" Height="53" Width="113" FontSize="20" Checked="CheckBox_Checked"/>
+    <Button x:Name="Button" Content="Continue" HorizontalAlignment="Left" Margin="232,217,0,0" VerticalAlignment="Top" Height="40" Width="113" FontSize="20" Click="Button_Click_1" IsEnabled="False"/>
+    <TextBlock x:Name="TextOutput" HorizontalAlignment="Left" Margin="467,159,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="52" Width="119" FontSize="20"/>
+</Grid>
